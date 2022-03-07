@@ -13,5 +13,5 @@ The application will be a kart racing game with a certain time limit, while your
 
 # Unique Selling Points
 
-As described in the high concept section, the game will have a kiwi & australian classic feel to it. with a little bit of a political aspect to it with the pavlova. its set apart from most games as it is going to be a new zealand based game with inspiration by australia and new zealand classic fun cultures added into the game.
+As described in the high concept section, the game will have a little bit of a political aspect to it with the pavlova. its set apart from most games as it is going to be a new zealand based game with inspiration by australia and new zealand classic fun cultures added into the game.
 
