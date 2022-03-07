@@ -1,7 +1,8 @@
 # Mission Statement
 The chosen game of interest that i have chosen to design and develop is is a 3rd person Kiwi Klassic kart game. a fun game that juggles both kiwi and karts to create a fun race against the clock game! 
 
-### [Karting MicroGame](https://assetstorev1-prd-cdn.unity3d.com/package-screenshot/f04898cf-b2e8-47eb-b7f4-99d3c97be941.webp)
+The Game Environment i will be developing will have a similar feel to it as the [Karting MicroGame](https://assetstorev1-prd-cdn.unity3d.com/package-screenshot/f04898cf-b2e8-47eb-b7f4-99d3c97be941.webp) .
+
 ![image](https://user-images.githubusercontent.com/79489152/157005296-5479935e-d277-4eed-9219-9de7c0f1e209.png)
 
 # High Concept
