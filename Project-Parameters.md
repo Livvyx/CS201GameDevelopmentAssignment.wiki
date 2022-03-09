@@ -51,6 +51,12 @@ For the creation of klassic kiwi kart the budget is not yet confirmed as there i
 **Unity Game Engine [Version 2020.3.30f1]**
 ***
 ### Target Audience
-The target audience that is being targetted is young male and females potentially current and graduated students, aged 16-25 as after researching the latest 2022 demographic for gamers, Is that 70% of gamers are over the age 18. they will also have a mixed range of different environments and cultures, but the important main language to start off with will be english dominated countries.
+[References](https://techjury.net/blog/video-game-demographics/#gref)
+### Primary Target Audience
+
+The Primary target audience is young 18-25 year old male and females that are current or graduated students located in Australia And New Zealand but not limitied to. After researching the latest 2022 demographic for games, its said to be that 70% of gamers are over the age of 18. they will also have a mixed range of different environments and cultures, but the important main language to start off with will be english dominated countries. 
+
+The 3d game would appeal to this target audience because its a good way to tone down after a hard day at work or of study, with the visual aspect of the wonderous world of New Zealand and Australian culture, it will either give the user a giggle or just a genuine idea of what these two funky countries have to offer. It has good replayability for the klassic kiwi kart game, which allows the user to enjoy the experience of kiwi kart for longer periods of time, similar to the games mario kart and crash bandicoot.
+
 ***
 
